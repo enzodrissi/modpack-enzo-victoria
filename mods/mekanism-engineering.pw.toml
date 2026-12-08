@@ -1,13 +1,13 @@
 name = "Mekanism: Engineering"
-filename = "mekanismengineering-1.4.0-mc1.21.1-neoforge.jar"
+filename = "mekanismengineering-1.4.1-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9baa9a1dd66d81b098365bf2d2d88c55b04c915b"
+hash = "9635b2b31f8279d214c392a4fbda882e1f465bb1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10021646
+file-id = 10135750
 project-id = 1706106
