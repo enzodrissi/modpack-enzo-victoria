@@ -1,3 +1,4 @@
 *.jar
 !mods/*.jar
 server/.env
+!jars/*.jar

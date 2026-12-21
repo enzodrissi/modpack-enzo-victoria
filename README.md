@@ -146,6 +146,8 @@ Victoria reçoit les changements à son prochain lancement.
 
 **Mekanism: Engineering** : pris sur [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mekanism-engineering) (`mods/mekanism-engineering.pw.toml`). Le workflow GitHub `Suivre Mekanism Engineering` vérifie toutes les 3 h s'il y a un nouveau fichier 1.21.1 NeoForge et pousse la mise à jour tout seul. Le serveur la prend à son prochain redémarrage, Victoria à son prochain lancement. Pour forcer : onglet Actions du dépôt, « Run workflow ».
 
+**En attendant la 2.0 sur CurseForge** : le pack installe le jar d'essai `jars/mekanismengineering-2.0.0-mc1.21.1-neoforge.jar` de ce dépôt. Dès qu'un fichier plus récent que la 1.4.1 sort sur CurseForge, le workflow bascule dessus tout seul ; `jars/` peut alors être supprimé.
+
 **Serveur sur plusieurs PC** : le tunnel playit.gg donne une adresse publique fixe, sans redirection de port. Sur chaque PC : cloner le dépôt, créer `server/.env` (hors Git) avec `COMPOSE_PROFILES=tunnel` et `SECRET_KEY=<clé playit>`, puis `docker compose up -d` dans `server/`. Même clé partout, un seul serveur allumé à la fois. Chaque PC a son propre monde (volume Docker `mc-data`).
 
 **Mekanism Covers** : retiré du pack (abandonné, son mixin Sodium 0.6 faisait planter le jeu avec Sodium 0.8).
