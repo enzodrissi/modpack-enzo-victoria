@@ -3,6 +3,8 @@
 # ponytail: un seul mod suivi ; passer à `packwiz update --all` pour suivre tout le pack.
 name: Suivre Mekanism Engineering
 on:
+  schedule:
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
