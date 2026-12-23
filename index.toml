@@ -599,6 +599,11 @@ hash = "84c5f4cd596d3e74c8044920140016c7467589080df966ff0dde9208e0ecdbb5"
 metafile = true
 
 [[files]]
+file = "mods/huhutalk.pw.toml"
+hash = "a623fdcafd22a346e30e358ab1ed9d802c211e2cebd9396807a973542f355411"
+metafile = true
+
+[[files]]
 file = "mods/iglee-library.pw.toml"
 hash = "f0faf003008fa89253cdc43a85873ec62ef86057c3e6997c400ef748251bfdbf"
 metafile = true
