@@ -835,7 +835,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-engineering.pw.toml"
-hash = "7d1c1d56e7237a4636c217b83ec34643583802af263289ef6b386846e1b54d71"
+hash = "af49e571f754eb95594a8d1b4c1f6a6c4c77432a3c0f2dca9c5c0741e39cde41"
 metafile = true
 
 [[files]]
