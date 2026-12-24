@@ -4,7 +4,7 @@ side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "45274789ab02a627e3cef8ee4e0d70f514030ad4"
+hash = "6d1e629b626c89e58d37c2dedfe12fd1f3d3d151"
 url = "https://raw.githubusercontent.com/enzodrissi/modpack-enzo-victoria/main/jars/mekanismengineering-2.0.0-mc1.21.1-neoforge.jar"
 
 [update]
